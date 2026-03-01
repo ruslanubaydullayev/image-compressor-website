@@ -1,0 +1,17 @@
+{
+  "name": "image-compressor",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "npx nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview"
+  },
+  "dependencies": {
+    "browser-image-compression": "^2.0.2",
+    "nuxt": "^3.14.0",
+    "vue": "^3.5.0"
+  },
+  "devDependencies": {}
+}
